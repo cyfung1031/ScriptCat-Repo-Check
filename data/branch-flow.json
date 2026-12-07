@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:54:28.268Z",
+  "generatedAt": "2026-12-07T11:40:34.278Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,30 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "e9e33710e45803ff167ff22f39a5d397a67d6ff5",
+      "shortSha": "e9e3371",
+      "title": "🐛 脚本列表恢复跳转脚本发布页的入口 (#1883)",
+      "author": "wangyizhi",
+      "date": "2026-12-07T03:18:34Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/e9e33710e45803ff167ff22f39a5d397a67d6ff5"
+    },
+    {
+      "sha": "448df2f26148188a0df7a291c3cb736953c78464",
+      "shortSha": "448df2f",
+      "title": "🌐 add Arabic (ar-SA) translation (#1879)",
+      "author": "Moamen Abdulraouf",
+      "date": "2026-12-07T02:37:27Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/448df2f26148188a0df7a291c3cb736953c78464"
+    },
+    {
+      "sha": "302a514dfad570a0e3f4f67f964080c682395194",
+      "shortSha": "302a514",
+      "title": "🌐 修正德语运行环境选项名称 (#1877)",
+      "author": "nl-code-max",
+      "date": "2026-12-07T02:36:48Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/302a514dfad570a0e3f4f67f964080c682395194"
+    },
     {
       "sha": "28d6b0d2e537a092698982b0a4e5529d2e6f0df5",
       "shortSha": "28d6b0d",
@@ -1265,30 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-13T08:40:55Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/ce808da097e0415548a0de7b74149024333caa52"
-    },
-    {
-      "sha": "7b9c3a42b041199d02ac09bf1b2a210e24b69e66",
-      "shortSha": "7b9c3a4",
-      "title": "✨ 完善备份/还原/导入完整性：SC/TM/VM 自定义配置 + 设置备份 + 资源修复 (#1554)",
-      "author": "wangyizhi",
-      "date": "2026-07-13T06:31:45Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/7b9c3a42b041199d02ac09bf1b2a210e24b69e66"
-    },
-    {
-      "sha": "1905379ac4a8d0a34ba3c1157e2102d8604de569",
-      "shortSha": "1905379",
-      "title": "⬆️ 升级 TypeScript 至 6.0.3 (#1567)",
-      "author": "cyfung1031",
-      "date": "2026-07-13T02:10:15Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/1905379ac4a8d0a34ba3c1157e2102d8604de569"
-    },
-    {
-      "sha": "9a65cd7343e63f42752cbe2cc422245b6adf74e9",
-      "shortSha": "9a65cd7",
-      "title": "🐛 修复编辑器激活标签页关闭按钮被隐藏 (close #1556)",
-      "author": "王一之",
-      "date": "2026-07-09T02:01:43Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/9a65cd7343e63f42752cbe2cc422245b6adf74e9"
     }
   ],
   "betaCommits": [
@@ -3547,7 +3547,10 @@
     "c8e6811113de1ff714f033d2ea5cc6228f105d0d",
     "45ab315afe43e9e4042b762829763cc4c6cb703e",
     "b4148ec86eb9e2287ceb8952f399ec222bb739a9",
-    "28d6b0d2e537a092698982b0a4e5529d2e6f0df5"
+    "28d6b0d2e537a092698982b0a4e5529d2e6f0df5",
+    "302a514dfad570a0e3f4f67f964080c682395194",
+    "448df2f26148188a0df7a291c3cb736953c78464",
+    "e9e33710e45803ff167ff22f39a5d397a67d6ff5"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
