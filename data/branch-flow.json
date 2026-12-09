@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:47:25.908Z",
+  "generatedAt": "2026-12-09T12:51:24.095Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,46 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "e3a2b729884788386af339d1ac4a5b4f735540d8",
+      "shortSha": "e3a2b72",
+      "title": "🐛 脚本链接安装恢复就地显示安装页，修复 #1887 的跳转与闪标签 (#1890)",
+      "author": "wangyizhi",
+      "date": "2026-12-09T09:55:22Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/e3a2b729884788386af339d1ac4a5b4f735540d8"
+    },
+    {
+      "sha": "31463fe3248d3579189b3e9a9724683fa0f57fff",
+      "shortSha": "31463fe",
+      "title": "🐛 修复与 TM/VM 共存时安装页打不开；✨ 安装后打开文档站安装完成页 (#1887)",
+      "author": "wangyizhi",
+      "date": "2026-12-09T07:44:59Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/31463fe3248d3579189b3e9a9724683fa0f57fff"
+    },
+    {
+      "sha": "4e02a3e4c93a87b6954fef1cb92bf3893fd07563",
+      "shortSha": "4e02a3e",
+      "title": "🐛 修复 GM_xmlhttpRequest 同 URL 并发 Cookie 串用 (#1870) (#1871)",
+      "author": "cyfung1031",
+      "date": "2026-12-09T07:43:55Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/4e02a3e4c93a87b6954fef1cb92bf3893fd07563"
+    },
+    {
+      "sha": "036907fde6e0ee821dc6e146bbe3aa673a27d634",
+      "shortSha": "036907f",
+      "title": "✨ 脚本列表检查更新：行内状态、检查进度与按原因分组的失败详情 (#1884)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-09T05:46:49Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/036907fde6e0ee821dc6e146bbe3aa673a27d634"
+    },
+    {
+      "sha": "c7a7107850ee26a24c9fefa93d4e87ec0b16e8a0",
+      "shortSha": "c7a7107",
+      "title": "🐛 popup 提示浏览器收回了本站访问权限 (#1885)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-09T04:07:48Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/c7a7107850ee26a24c9fefa93d4e87ec0b16e8a0"
+    },
     {
       "sha": "e9e33710e45803ff167ff22f39a5d397a67d6ff5",
       "shortSha": "e9e3371",
@@ -1249,46 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-07-16T09:56:45Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/48e96351e9bbbeefae4275d53aa5b076fc71f79b"
-    },
-    {
-      "sha": "550c0b178989f8c1287bec4270b339cf8fbdee26",
-      "shortSha": "550c0b1",
-      "title": "🐛 selfMetadata 支持空覆盖:修复匹配/排除/标签/运行时机「删除即复活」 (#1579)",
-      "author": "wangyizhi",
-      "date": "2026-07-16T08:14:06Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/550c0b178989f8c1287bec4270b339cf8fbdee26"
-    },
-    {
-      "sha": "e6a7aeb2c69fd93aef2701fdfa751911b9416339",
-      "shortSha": "e6a7aeb",
-      "title": "⚡ e2e: 分片 CI 并复用预配置 Profile，降低 Chromium 启动开销 (#1569)",
-      "author": "cyfung1031",
-      "date": "2026-07-14T15:46:45Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/e6a7aeb2c69fd93aef2701fdfa751911b9416339"
-    },
-    {
-      "sha": "6c02b0a147bb29970b1d64c2593a0a7f5d662336",
-      "shortSha": "6c02b0a",
-      "title": "🌐 Turkish Language (#1557)",
-      "author": "azizaktas",
-      "date": "2026-07-14T03:10:30Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/6c02b0a147bb29970b1d64c2593a0a7f5d662336"
-    },
-    {
-      "sha": "cc0b3cb87af9d2bf4b62ae1c48cc259251cc8b0b",
-      "shortSha": "cc0b3cb",
-      "title": "fix(dep): [DEP0040] DeprecationWarning: The `punycode` module is deprecated. (#1574)",
-      "author": "cyfung1031",
-      "date": "2026-07-13T09:31:34Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/cc0b3cb87af9d2bf4b62ae1c48cc259251cc8b0b"
-    },
-    {
-      "sha": "ce808da097e0415548a0de7b74149024333caa52",
-      "shortSha": "ce808da",
-      "title": "🔧 升级 GitHub Actions 并使用 Corepack 配置 pnpm (#1575)",
-      "author": "cyfung1031",
-      "date": "2026-07-13T08:40:55Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/ce808da097e0415548a0de7b74149024333caa52"
     }
   ],
   "betaCommits": [
@@ -3550,7 +3550,12 @@
     "28d6b0d2e537a092698982b0a4e5529d2e6f0df5",
     "302a514dfad570a0e3f4f67f964080c682395194",
     "448df2f26148188a0df7a291c3cb736953c78464",
-    "e9e33710e45803ff167ff22f39a5d397a67d6ff5"
+    "e9e33710e45803ff167ff22f39a5d397a67d6ff5",
+    "c7a7107850ee26a24c9fefa93d4e87ec0b16e8a0",
+    "036907fde6e0ee821dc6e146bbe3aa673a27d634",
+    "4e02a3e4c93a87b6954fef1cb92bf3893fd07563",
+    "31463fe3248d3579189b3e9a9724683fa0f57fff",
+    "e3a2b729884788386af339d1ac4a5b4f735540d8"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
