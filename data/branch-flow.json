@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:13:44.934Z",
+  "generatedAt": "2026-12-10T19:49:57.108Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,30 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "3f54048673d54f47f6761c0108aa4fffd525032a",
+      "shortSha": "3f54048",
+      "title": "🐛 修复坚果云同步每轮重推未改动的脚本与状态文件，并减少空闲轮次的下载 (#1866)",
+      "author": "wangyizhi",
+      "date": "2026-12-10T10:10:47Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/3f54048673d54f47f6761c0108aa4fffd525032a"
+    },
+    {
+      "sha": "a1bc6b7b26739e01d1e529d468f27bae13d6fd60",
+      "shortSha": "a1bc6b7",
+      "title": "🐛 修复 GM_xmlhttpRequest 对无 Content-Type 的响应（如 204）返回空 responseHeaders (#1892)",
+      "author": "wangyizhi",
+      "date": "2026-12-10T07:00:30Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/a1bc6b7b26739e01d1e529d468f27bae13d6fd60"
+    },
+    {
+      "sha": "e8d270d63e56f8a6dd0257fdfd8b419576ba27f8",
+      "shortSha": "e8d270d",
+      "title": "🐛 修复 popup 内容很短时更多菜单被窗口截断 (#1881) (#1893)",
+      "author": "wangyizhi",
+      "date": "2026-12-10T06:50:22Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/e8d270d63e56f8a6dd0257fdfd8b419576ba27f8"
+    },
     {
       "sha": "e3a2b729884788386af339d1ac4a5b4f735540d8",
       "shortSha": "e3a2b72",
@@ -1265,30 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-16T12:01:25Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/5a1c26591283f074ee0abc0e18c3be583eb56d0e"
-    },
-    {
-      "sha": "be4b70843e55086b0c92eda1e3ade76bd210d4c2",
-      "shortSha": "be4b708",
-      "title": "🐛 修复 window.focus 窗口聚焦并加强 windowId 校验 (#1577)",
-      "author": "cyfung1031",
-      "date": "2026-07-16T11:21:37Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/be4b70843e55086b0c92eda1e3ade76bd210d4c2"
-    },
-    {
-      "sha": "6c9639b824c2f30eafdaa0527250224d14c5e8ce",
-      "shortSha": "6c9639b",
-      "title": "💄 增加 popup 紧凑布局选项 (#1551)",
-      "author": "cyfung1031",
-      "date": "2026-07-16T10:59:36Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/6c9639b824c2f30eafdaa0527250224d14c5e8ce"
-    },
-    {
-      "sha": "48e96351e9bbbeefae4275d53aa5b076fc71f79b",
-      "shortSha": "48e9635",
-      "title": " ✨ 增加脚本回收站功能 (#1585)",
-      "author": "wangyizhi",
-      "date": "2026-07-16T09:56:45Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/48e96351e9bbbeefae4275d53aa5b076fc71f79b"
     }
   ],
   "betaCommits": [
@@ -3555,7 +3555,10 @@
     "036907fde6e0ee821dc6e146bbe3aa673a27d634",
     "4e02a3e4c93a87b6954fef1cb92bf3893fd07563",
     "31463fe3248d3579189b3e9a9724683fa0f57fff",
-    "e3a2b729884788386af339d1ac4a5b4f735540d8"
+    "e3a2b729884788386af339d1ac4a5b4f735540d8",
+    "e8d270d63e56f8a6dd0257fdfd8b419576ba27f8",
+    "a1bc6b7b26739e01d1e529d468f27bae13d6fd60",
+    "3f54048673d54f47f6761c0108aa4fffd525032a"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
