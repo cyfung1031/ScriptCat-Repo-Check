@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:01:12.916Z",
+  "generatedAt": "2026-12-14T15:44:39.462Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,30 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "cd44147feff6f87778c4a2c60a0610c69e2379c2",
+      "shortSha": "cd44147",
+      "title": "🐛 popup 没有公告时隐藏铃铛按钮 (#1625) (#1897)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-14T14:48:45Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/cd44147feff6f87778c4a2c60a0610c69e2379c2"
+    },
+    {
+      "sha": "e2f1cea6388ff4d8b4eafe89be3706d419f6b882",
+      "shortSha": "e2f1cea",
+      "title": "🐛 安装脚本后对账批量更新缓存，移除已过期的待更新记录 (#1894)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-14T14:40:12Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/e2f1cea6388ff4d8b4eafe89be3706d419f6b882"
+    },
+    {
+      "sha": "043255715b696b5943dcc9f8190de91a3a47e608",
+      "shortSha": "0432557",
+      "title": "🐛 修复 GM_cookie.set 和 GM.cookie.set 丢失 sameSite 参数 (#1903)",
+      "author": "cyfung1031",
+      "date": "2026-12-14T14:22:21Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/043255715b696b5943dcc9f8190de91a3a47e608"
+    },
     {
       "sha": "3f54048673d54f47f6761c0108aa4fffd525032a",
       "shortSha": "3f54048",
@@ -1265,30 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-17T11:13:14Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/fc9ae99b4af76439777aa73c39d5329e109ef53a"
-    },
-    {
-      "sha": "f0d297c7e5d4a0e762749309c5a805b98be70242",
-      "shortSha": "f0d297c",
-      "title": "🐛 修复日志定时清理失效 (#1599)",
-      "author": "wangyizhi",
-      "date": "2026-07-17T08:11:24Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/f0d297c7e5d4a0e762749309c5a805b98be70242"
-    },
-    {
-      "sha": "182b2c9961f886854ed466cb4c2defd1898870db",
-      "shortSha": "182b2c9",
-      "title": "🐛 修复开发环境 debug 日志持久化 (#1592)",
-      "author": "wangyizhi",
-      "date": "2026-07-16T14:44:03Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/182b2c9961f886854ed466cb4c2defd1898870db"
-    },
-    {
-      "sha": "5a1c26591283f074ee0abc0e18c3be583eb56d0e",
-      "shortSha": "5a1c265",
-      "title": "⬆️ 升级依赖并修复 pnpm audit 安全警告 (#1576)",
-      "author": "cyfung1031",
-      "date": "2026-07-16T12:01:25Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/5a1c26591283f074ee0abc0e18c3be583eb56d0e"
     }
   ],
   "betaCommits": [
@@ -3558,7 +3558,10 @@
     "e3a2b729884788386af339d1ac4a5b4f735540d8",
     "e8d270d63e56f8a6dd0257fdfd8b419576ba27f8",
     "a1bc6b7b26739e01d1e529d468f27bae13d6fd60",
-    "3f54048673d54f47f6761c0108aa4fffd525032a"
+    "3f54048673d54f47f6761c0108aa4fffd525032a",
+    "043255715b696b5943dcc9f8190de91a3a47e608",
+    "e2f1cea6388ff4d8b4eafe89be3706d419f6b882",
+    "cd44147feff6f87778c4a2c60a0610c69e2379c2"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
