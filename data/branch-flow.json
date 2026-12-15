@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:44:39.462Z",
+  "generatedAt": "2026-12-15T12:44:25.231Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,22 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "b34322889fc51976af2fa7f3d18b13b9dd1f1c19",
+      "shortSha": "b343228",
+      "title": "🐛 GM_registerMenuCommand 回调传入 MouseEvent / KeyboardEvent，兼容 TM 4.14+ (#1895)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-15T02:03:21Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/b34322889fc51976af2fa7f3d18b13b9dd1f1c19"
+    },
+    {
+      "sha": "027af38bf67a06531a8ad72252f63967cfc2410d",
+      "shortSha": "027af38",
+      "title": "✨ 编辑器设置新增「自动换行」开关 (#941) (#1898)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-15T01:42:36Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/027af38bf67a06531a8ad72252f63967cfc2410d"
+    },
     {
       "sha": "cd44147feff6f87778c4a2c60a0610c69e2379c2",
       "shortSha": "cd44147",
@@ -1273,22 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-17T12:37:38Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/7dc4a9296b26bfa021e772b194004a33955d1fc6"
-    },
-    {
-      "sha": "2f4ac7b53908772e4104fa2117d5f9c8d193afbf",
-      "shortSha": "2f4ac7b",
-      "title": "🐛 修复 async_queue 压力测试在 CI 争抢下的超时误报 (#1600)",
-      "author": "cyfung1031",
-      "date": "2026-07-17T11:13:47Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/2f4ac7b53908772e4104fa2117d5f9c8d193afbf"
-    },
-    {
-      "sha": "fc9ae99b4af76439777aa73c39d5329e109ef53a",
-      "shortSha": "fc9ae99",
-      "title": "🐛 Fix cloud sync state consistency and provider-safe conflict handling (#1504)",
-      "author": "cyfung1031",
-      "date": "2026-07-17T11:13:14Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/fc9ae99b4af76439777aa73c39d5329e109ef53a"
     }
   ],
   "betaCommits": [
@@ -3561,7 +3561,9 @@
     "3f54048673d54f47f6761c0108aa4fffd525032a",
     "043255715b696b5943dcc9f8190de91a3a47e608",
     "e2f1cea6388ff4d8b4eafe89be3706d419f6b882",
-    "cd44147feff6f87778c4a2c60a0610c69e2379c2"
+    "cd44147feff6f87778c4a2c60a0610c69e2379c2",
+    "027af38bf67a06531a8ad72252f63967cfc2410d",
+    "b34322889fc51976af2fa7f3d18b13b9dd1f1c19"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
