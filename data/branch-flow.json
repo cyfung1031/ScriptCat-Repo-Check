@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:44:25.231Z",
+  "generatedAt": "2026-12-16T06:36:39.960Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,54 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "796a79ce52982ce3e9a9b28eb34f84132b43bc16",
+      "shortSha": "796a79c",
+      "title": "📄 明确脚本更新与批量更新的架构契约及 Agent 指引 (#1900)",
+      "author": "cyfung1031",
+      "date": "2026-12-16T06:14:59Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/796a79ce52982ce3e9a9b28eb34f84132b43bc16"
+    },
+    {
+      "sha": "ee264d6f036b4ce3ed48f2f24e38e2d18f20f081",
+      "shortSha": "ee264d6",
+      "title": "♻️ 清理冗余单测、死代码、无意义兜底及过期文档注释 (#1909)",
+      "author": "wangyizhi",
+      "date": "2026-12-16T06:06:14Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/ee264d6f036b4ce3ed48f2f24e38e2d18f20f081"
+    },
+    {
+      "sha": "89bdb641671b7fc89defa0d3fb89954f205ffa35",
+      "shortSha": "89bdb64",
+      "title": "🐛 修复资源拉取失败留下的空占位导致备份导出崩溃 (#1902) (#1908)",
+      "author": "wangyizhi",
+      "date": "2026-12-16T03:59:57Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/89bdb641671b7fc89defa0d3fb89954f205ffa35"
+    },
+    {
+      "sha": "69f620c604bcbfe4443b4bd4b6aba3d8c9f7012d",
+      "shortSha": "69f620c",
+      "title": "🐛 检查脚本更新时记录开始与汇总日志 (#1899) (#1906)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-16T03:50:40Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/69f620c604bcbfe4443b4bd4b6aba3d8c9f7012d"
+    },
+    {
+      "sha": "d14f51c11d4f99566329d9d5c0421a1fca48b3cc",
+      "shortSha": "d14f51c",
+      "title": "🐛 回收站配置未加载完成时删除脚本不再提示可撤销 (#1621) (#1905)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-16T02:41:03Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/d14f51c11d4f99566329d9d5c0421a1fca48b3cc"
+    },
+    {
+      "sha": "9455976f9bac90d0598ae6004a0662cd0c8babe6",
+      "shortSha": "9455976",
+      "title": "🐛 导入备份时用备份内容替换下载失败留下的空资源记录 (#1150) (#1896)",
+      "author": "Joshua Azmy",
+      "date": "2026-12-16T02:33:38Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/9455976f9bac90d0598ae6004a0662cd0c8babe6"
+    },
     {
       "sha": "b34322889fc51976af2fa7f3d18b13b9dd1f1c19",
       "shortSha": "b343228",
@@ -1241,54 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-20T01:43:36Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/31fe2be86354db3deb18165d12472750c648d0f0"
-    },
-    {
-      "sha": "4e7e8067eafa64973d9e709092a187ef3228903a",
-      "shortSha": "4e7e806",
-      "title": "📄 修正 AGENTS.md 与 develop.md 中的过期事实与措辞歧义 (#1611)",
-      "author": "cyfung1031",
-      "date": "2026-07-19T07:22:23Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/4e7e8067eafa64973d9e709092a187ef3228903a"
-    },
-    {
-      "sha": "05ee6bd00e0dec98be6a300ac09cc258edce2cc7",
-      "shortSha": "05ee6bd",
-      "title": "🐛 修复保存脚本改名后浏览器标签页标题未同步更新 (#1607)",
-      "author": "cyfung1031",
-      "date": "2026-07-19T00:20:06Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/05ee6bd00e0dec98be6a300ac09cc258edce2cc7"
-    },
-    {
-      "sha": "44f57948fd9ef1c4e2808ea77ee4c3e6e710a367",
-      "shortSha": "44f5794",
-      "title": "📄 提升 PR 描述规范的可见度，防止代理默认回退到通用模板 (#1610)",
-      "author": "cyfung1031",
-      "date": "2026-07-18T18:07:58Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/44f57948fd9ef1c4e2808ea77ee4c3e6e710a367"
-    },
-    {
-      "sha": "82546b12b7d8104c36e528a510b7ad423a3e0531",
-      "shortSha": "82546b1",
-      "title": "🌐 Cover chrome.i18n messages.json and Monaco editor langs for pt-BR / tr-TR (#1605)",
-      "author": "wangyizhi",
-      "date": "2026-07-18T17:32:22Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/82546b12b7d8104c36e528a510b7ad423a3e0531"
-    },
-    {
-      "sha": "83f32cca2d64ee744a505eec2351cfc0b7d1f909",
-      "shortSha": "83f32cc",
-      "title": "🌐 Brazilian Portuguese/pt-BR Translation (#1587)",
-      "author": "Lucas",
-      "date": "2026-07-17T17:23:49Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/83f32cca2d64ee744a505eec2351cfc0b7d1f909"
-    },
-    {
-      "sha": "7dc4a9296b26bfa021e772b194004a33955d1fc6",
-      "shortSha": "7dc4a92",
-      "title": "📄 明确代理创建 PR 的描述规范 (#1601)",
-      "author": "cyfung1031",
-      "date": "2026-07-17T12:37:38Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/7dc4a9296b26bfa021e772b194004a33955d1fc6"
     }
   ],
   "betaCommits": [
@@ -3563,7 +3563,13 @@
     "e2f1cea6388ff4d8b4eafe89be3706d419f6b882",
     "cd44147feff6f87778c4a2c60a0610c69e2379c2",
     "027af38bf67a06531a8ad72252f63967cfc2410d",
-    "b34322889fc51976af2fa7f3d18b13b9dd1f1c19"
+    "b34322889fc51976af2fa7f3d18b13b9dd1f1c19",
+    "9455976f9bac90d0598ae6004a0662cd0c8babe6",
+    "d14f51c11d4f99566329d9d5c0421a1fca48b3cc",
+    "69f620c604bcbfe4443b4bd4b6aba3d8c9f7012d",
+    "89bdb641671b7fc89defa0d3fb89954f205ffa35",
+    "ee264d6f036b4ce3ed48f2f24e38e2d18f20f081",
+    "796a79ce52982ce3e9a9b28eb34f84132b43bc16"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
