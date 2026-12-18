@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:25:13.119Z",
+  "generatedAt": "2026-12-18T09:44:02.053Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "7bfd077f7ca6dd218af8de38b3afdc96dd7e1507",
+      "shortSha": "7bfd077",
+      "title": "📄 精簡 AGENTS.md：以禁止式護欄取代冗長的 Agent 操作指令 (#1842)",
+      "author": "cyfung1031",
+      "date": "2026-12-18T03:41:00Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/7bfd077f7ca6dd218af8de38b3afdc96dd7e1507"
+    },
     {
       "sha": "796a79ce52982ce3e9a9b28eb34f84132b43bc16",
       "shortSha": "796a79c",
@@ -1281,14 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-07-20T02:37:13Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/74a9814a88a585aea1f410cf4d008b790d8ab557"
-    },
-    {
-      "sha": "31fe2be86354db3deb18165d12472750c648d0f0",
-      "shortSha": "31fe2be",
-      "title": "📄 补充注释规范：拒绝审计追溯标签、复述性与失效注释 (#1602)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T01:43:36Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/31fe2be86354db3deb18165d12472750c648d0f0"
     }
   ],
   "betaCommits": [
@@ -3569,7 +3569,8 @@
     "69f620c604bcbfe4443b4bd4b6aba3d8c9f7012d",
     "89bdb641671b7fc89defa0d3fb89954f205ffa35",
     "ee264d6f036b4ce3ed48f2f24e38e2d18f20f081",
-    "796a79ce52982ce3e9a9b28eb34f84132b43bc16"
+    "796a79ce52982ce3e9a9b28eb34f84132b43bc16",
+    "7bfd077f7ca6dd218af8de38b3afdc96dd7e1507"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
