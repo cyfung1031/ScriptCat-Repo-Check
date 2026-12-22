@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:30:20.042Z",
+  "generatedAt": "2026-12-22T09:00:19.531Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,38 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "66f53ffbdb22b37dec1b548afad229b66ff93059",
+      "shortSha": "66f53ff",
+      "title": "🐛 修复 GM_xmlhttpRequest 在扩展后台编码大块二进制响应时丢失数据 (#1915)",
+      "author": "cbingb666",
+      "date": "2026-12-22T07:13:16Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/66f53ffbdb22b37dec1b548afad229b66ff93059"
+    },
+    {
+      "sha": "06840cc73729ae0ef2b40318c2d47576bbbfa409",
+      "shortSha": "06840cc",
+      "title": "🐛 修复 Agent 错误重试、百度网盘下载、通知进度与 document-body 执行时机 (#1916)",
+      "author": "wangyizhi",
+      "date": "2026-12-22T07:12:32Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/06840cc73729ae0ef2b40318c2d47576bbbfa409"
+    },
+    {
+      "sha": "d78ace17688df1ca15777fec32d0a6804b85881a",
+      "shortSha": "d78ace1",
+      "title": "📄 全面核对并精简开发文档，修正过期说明并对齐术语规范 (#1912)",
+      "author": "cyfung1031",
+      "date": "2026-12-22T06:50:50Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/d78ace17688df1ca15777fec32d0a6804b85881a"
+    },
+    {
+      "sha": "250536a4f1b1551df219d63515d690502ae31804",
+      "shortSha": "250536a",
+      "title": "🐛 修复 content 注入时 GM.info.sandboxMode 错误返回 raw 的问题 (#1913)",
+      "author": "cyfung1031",
+      "date": "2026-12-22T06:09:10Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/250536a4f1b1551df219d63515d690502ae31804"
+    },
     {
       "sha": "7bfd077f7ca6dd218af8de38b3afdc96dd7e1507",
       "shortSha": "7bfd077",
@@ -1257,38 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-20T09:32:14Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/3461fd4993cf8218ee3f877aae6596a1abfcedbb"
-    },
-    {
-      "sha": "46ebef81084395b2773a3d3be5ef097e98550221",
-      "shortSha": "46ebef8",
-      "title": "🌐 新增翻译完整性机械检查 (check:i18n) (#1606)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T09:13:30Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/46ebef81084395b2773a3d3be5ef097e98550221"
-    },
-    {
-      "sha": "9c6e2f10cdc9d1eda6b312c98391e97ba9ef9cc5",
-      "shortSha": "9c6e2f1",
-      "title": "🌐 add Korean (ko-KR) translation (#1568)",
-      "author": "moduvoice",
-      "date": "2026-07-20T08:39:54Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/9c6e2f10cdc9d1eda6b312c98391e97ba9ef9cc5"
-    },
-    {
-      "sha": "82c38bae611de52a468c9973e814d5e14652b8de",
-      "shortSha": "82c38ba",
-      "title": "✅ add popup matching regression e2e tests (#1595)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T05:58:02Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/82c38bae611de52a468c9973e814d5e14652b8de"
-    },
-    {
-      "sha": "74a9814a88a585aea1f410cf4d008b790d8ab557",
-      "shortSha": "74a9814",
-      "title": "脚本同步设置改为即时保存 (#1615)",
-      "author": "wangyizhi",
-      "date": "2026-07-20T02:37:13Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/74a9814a88a585aea1f410cf4d008b790d8ab557"
     }
   ],
   "betaCommits": [
@@ -3570,7 +3570,11 @@
     "89bdb641671b7fc89defa0d3fb89954f205ffa35",
     "ee264d6f036b4ce3ed48f2f24e38e2d18f20f081",
     "796a79ce52982ce3e9a9b28eb34f84132b43bc16",
-    "7bfd077f7ca6dd218af8de38b3afdc96dd7e1507"
+    "7bfd077f7ca6dd218af8de38b3afdc96dd7e1507",
+    "250536a4f1b1551df219d63515d690502ae31804",
+    "d78ace17688df1ca15777fec32d0a6804b85881a",
+    "06840cc73729ae0ef2b40318c2d47576bbbfa409",
+    "66f53ffbdb22b37dec1b548afad229b66ff93059"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
