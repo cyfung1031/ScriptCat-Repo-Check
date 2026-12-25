@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:30:17.250Z",
+  "generatedAt": "2026-12-25T06:13:57.397Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,22 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "a1285d68f083bf13354093d8ac3a8e1c784754e2",
+      "shortSha": "a1285d6",
+      "title": "🐛 修复批量更新、网络规则、备份与 VSCode 连接等处的提示与实际不符 (#1923)",
+      "author": "wangyizhi",
+      "date": "2026-12-25T05:40:29Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/a1285d68f083bf13354093d8ac3a8e1c784754e2"
+    },
+    {
+      "sha": "99e9205b5fdadad48f6af92ef44e397986a6659b",
+      "shortSha": "99e9205",
+      "title": "🐛 修复编辑器、日志、回收站与导入等处丢失数据和误操作的问题 (#1921)",
+      "author": "wangyizhi",
+      "date": "2026-12-25T03:35:52Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/99e9205b5fdadad48f6af92ef44e397986a6659b"
+    },
     {
       "sha": "66f53ffbdb22b37dec1b548afad229b66ff93059",
       "shortSha": "66f53ff",
@@ -1273,22 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-20T10:51:49Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/ebafdcd95950936a02761c76e6f27c2c5c06fa7b"
-    },
-    {
-      "sha": "3fc6ced2a16ca6abfbc7bfefaa66d1cc97343e34",
-      "shortSha": "3fc6ced",
-      "title": "🐛 修正回收站同名脚本保存确认文案 (#1622)",
-      "author": "wangyizhi",
-      "date": "2026-07-20T10:01:58Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/3fc6ced2a16ca6abfbc7bfefaa66d1cc97343e34"
-    },
-    {
-      "sha": "3461fd4993cf8218ee3f877aae6596a1abfcedbb",
-      "shortSha": "3461fd4",
-      "title": "📄 修正架构/测试/i18n 文档过期事实并解决跨文档政策冲突 (#1616)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T09:32:14Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/3461fd4993cf8218ee3f877aae6596a1abfcedbb"
     }
   ],
   "betaCommits": [
@@ -3574,7 +3574,9 @@
     "250536a4f1b1551df219d63515d690502ae31804",
     "d78ace17688df1ca15777fec32d0a6804b85881a",
     "06840cc73729ae0ef2b40318c2d47576bbbfa409",
-    "66f53ffbdb22b37dec1b548afad229b66ff93059"
+    "66f53ffbdb22b37dec1b548afad229b66ff93059",
+    "99e9205b5fdadad48f6af92ef44e397986a6659b",
+    "a1285d68f083bf13354093d8ac3a8e1c784754e2"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
