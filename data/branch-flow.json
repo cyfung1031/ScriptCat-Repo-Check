@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:13:57.397Z",
+  "generatedAt": "2026-12-25T13:59:23.500Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "709148fe3726ca4417c6d1d36a60373a75bfe656",
+      "shortSha": "709148f",
+      "title": "💄 改善窄窗口、手机授权页与键盘操作，编辑器增加保存按钮 (#1922)",
+      "author": "wangyizhi",
+      "date": "2026-12-25T06:19:50Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/709148fe3726ca4417c6d1d36a60373a75bfe656"
+    },
     {
       "sha": "a1285d68f083bf13354093d8ac3a8e1c784754e2",
       "shortSha": "a1285d6",
@@ -1281,14 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-20T12:04:09Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/95e64a8edc732b3dd60f6678e26fe7524d9ec21b"
-    },
-    {
-      "sha": "ebafdcd95950936a02761c76e6f27c2c5c06fa7b",
-      "shortSha": "ebafdcd",
-      "title": "✨ 未定义元数据标签在编辑器中显示警告 (#1608)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T10:51:49Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/ebafdcd95950936a02761c76e6f27c2c5c06fa7b"
     }
   ],
   "betaCommits": [
@@ -3576,7 +3576,8 @@
     "06840cc73729ae0ef2b40318c2d47576bbbfa409",
     "66f53ffbdb22b37dec1b548afad229b66ff93059",
     "99e9205b5fdadad48f6af92ef44e397986a6659b",
-    "a1285d68f083bf13354093d8ac3a8e1c784754e2"
+    "a1285d68f083bf13354093d8ac3a8e1c784754e2",
+    "709148fe3726ca4417c6d1d36a60373a75bfe656"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
