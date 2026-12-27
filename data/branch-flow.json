@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:55:34.540Z",
+  "generatedAt": "2026-12-27T16:17:34.865Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "07b8e15e32be4270814359aa379ce7d0d73b637b",
+      "shortSha": "07b8e15",
+      "title": "⚡️ 检查更新时同一版本的新代码只下载一次 (#1929)",
+      "author": "wangyizhi",
+      "date": "2026-12-27T15:44:59Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/07b8e15e32be4270814359aa379ce7d0d73b637b"
+    },
     {
       "sha": "709148fe3726ca4417c6d1d36a60373a75bfe656",
       "shortSha": "709148f",
@@ -1281,14 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-20T14:46:15Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/c7543bb0afdfd80ee29744c86da45856a5c5d97c"
-    },
-    {
-      "sha": "95e64a8edc732b3dd60f6678e26fe7524d9ec21b",
-      "shortSha": "95e64a8",
-      "title": "🐛 修复 GM_xmlhttpRequest 自定义 cookie 追加而非覆盖同名 cookie (#1604)",
-      "author": "cyfung1031",
-      "date": "2026-07-20T12:04:09Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/95e64a8edc732b3dd60f6678e26fe7524d9ec21b"
     }
   ],
   "betaCommits": [
@@ -3577,7 +3577,8 @@
     "66f53ffbdb22b37dec1b548afad229b66ff93059",
     "99e9205b5fdadad48f6af92ef44e397986a6659b",
     "a1285d68f083bf13354093d8ac3a8e1c784754e2",
-    "709148fe3726ca4417c6d1d36a60373a75bfe656"
+    "709148fe3726ca4417c6d1d36a60373a75bfe656",
+    "07b8e15e32be4270814359aa379ce7d0d73b637b"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
