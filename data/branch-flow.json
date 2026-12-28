@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:53:17.298Z",
+  "generatedAt": "2026-12-28T20:50:59.882Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "08459c579d58aaf2a34733f9934c9d6643b86464",
+      "shortSha": "08459c5",
+      "title": "💄 popup 脚本行整行可点击展开操作项 (#1924)",
+      "author": "wangyizhi",
+      "date": "2026-12-28T15:46:52Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/08459c579d58aaf2a34733f9934c9d6643b86464"
+    },
     {
       "sha": "675fb6d543451cc0dd0c5bf3463f42476440ec60",
       "shortSha": "675fb6d",
@@ -1281,14 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-07-21T11:02:32Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/301c13e1e381a63086f7cf88f0506f6c80801c09"
-    },
-    {
-      "sha": "e7d448b77fa5d8953639b7b75b06567239cfd467",
-      "shortSha": "e7d448b",
-      "title": "🦊 启用 Firefox MV3 构建并完善 sandbox/offscreen 通信 (#1561)",
-      "author": "cyfung1031",
-      "date": "2026-07-21T09:11:54Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/e7d448b77fa5d8953639b7b75b06567239cfd467"
     }
   ],
   "betaCommits": [
@@ -3579,7 +3579,8 @@
     "a1285d68f083bf13354093d8ac3a8e1c784754e2",
     "709148fe3726ca4417c6d1d36a60373a75bfe656",
     "07b8e15e32be4270814359aa379ce7d0d73b637b",
-    "675fb6d543451cc0dd0c5bf3463f42476440ec60"
+    "675fb6d543451cc0dd0c5bf3463f42476440ec60",
+    "08459c579d58aaf2a34733f9934c9d6643b86464"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
