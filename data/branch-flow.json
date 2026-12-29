@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:43:33.965Z",
+  "generatedAt": "2026-12-29T12:40:12.324Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "5b1ba60d535f45d0ad0beef2fdd8157384fcf663",
+      "shortSha": "5b1ba60",
+      "title": "🔖 release v1.5.3",
+      "author": "王一之",
+      "date": "2026-12-29T02:22:03Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/5b1ba60d535f45d0ad0beef2fdd8157384fcf663"
+    },
     {
       "sha": "23f0e210538369999d627c9d50521990f76c8ed7",
       "shortSha": "23f0e21",
@@ -1281,14 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-07-27T03:46:18Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/9686b3247ff72a80b2af3e8aafba19474f5260f8"
-    },
-    {
-      "sha": "2a933d71ec689059b7c3d32eecce04e440ec9a39",
-      "shortSha": "2a933d7",
-      "title": "🐛 修复安装页回退/关闭标签逻辑：改用 chrome.tabs.goBack 并区分同标签重定向 (#1594)",
-      "author": "cyfung1031",
-      "date": "2026-07-24T10:03:47Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/2a933d71ec689059b7c3d32eecce04e440ec9a39"
     }
   ],
   "betaCommits": [
@@ -3583,7 +3583,8 @@
     "08459c579d58aaf2a34733f9934c9d6643b86464",
     "35e51b6aa59eb22ce5513dde65552a60958240eb",
     "d44b91fb93548ad16c2686d7e5062fbbd8d32cd8",
-    "23f0e210538369999d627c9d50521990f76c8ed7"
+    "23f0e210538369999d627c9d50521990f76c8ed7",
+    "5b1ba60d535f45d0ad0beef2fdd8157384fcf663"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
