@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:50:59.882Z",
+  "generatedAt": "2026-12-29T03:43:33.965Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,30 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "23f0e210538369999d627c9d50521990f76c8ed7",
+      "shortSha": "23f0e21",
+      "title": "🐛 修复 Service Worker 启动时发往 offscreen 的首条消息丢失 (#1667) (#1918)",
+      "author": "Claniel",
+      "date": "2026-12-29T03:02:48Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/23f0e210538369999d627c9d50521990f76c8ed7"
+    },
+    {
+      "sha": "d44b91fb93548ad16c2686d7e5062fbbd8d32cd8",
+      "shortSha": "d44b91f",
+      "title": "🐛 修复 @match / @include 中 * 后的最后一段在网址中重复出现时不匹配 (#1930)",
+      "author": "glime",
+      "date": "2026-12-29T02:06:57Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/d44b91fb93548ad16c2686d7e5062fbbd8d32cd8"
+    },
+    {
+      "sha": "35e51b6aa59eb22ce5513dde65552a60958240eb",
+      "shortSha": "35e51b6",
+      "title": "🐛 修复多个网站同时触发更新提醒时重复打开批量更新页 (#1878) (#1932)",
+      "author": "wangyizhi",
+      "date": "2026-12-29T02:06:29Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/35e51b6aa59eb22ce5513dde65552a60958240eb"
+    },
     {
       "sha": "08459c579d58aaf2a34733f9934c9d6643b86464",
       "shortSha": "08459c5",
@@ -1265,30 +1289,6 @@
       "author": "cyfung1031",
       "date": "2026-07-24T10:03:47Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/2a933d71ec689059b7c3d32eecce04e440ec9a39"
-    },
-    {
-      "sha": "413bee9593259179e9db72be61d98f060fcf5738",
-      "shortSha": "413bee9",
-      "title": "🐛 迁移测试端点从 httpbun.com 到 httpbingo.org (#1617)",
-      "author": "cyfung1031",
-      "date": "2026-07-22T02:12:10Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/413bee9593259179e9db72be61d98f060fcf5738"
-    },
-    {
-      "sha": "0d45b0b76315cd19f0ced3046c976ae34dc87adb",
-      "shortSha": "0d45b0b",
-      "title": "✅ 完善测试设计规范并清理低价值用例 (#1628)",
-      "author": "wangyizhi",
-      "date": "2026-07-21T14:31:59Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/0d45b0b76315cd19f0ced3046c976ae34dc87adb"
-    },
-    {
-      "sha": "301c13e1e381a63086f7cf88f0506f6c80801c09",
-      "shortSha": "301c13e",
-      "title": "✅ 补全并重构高价值 E2E 覆盖 (#1629)",
-      "author": "wangyizhi",
-      "date": "2026-07-21T11:02:32Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/301c13e1e381a63086f7cf88f0506f6c80801c09"
     }
   ],
   "betaCommits": [
@@ -3580,7 +3580,10 @@
     "709148fe3726ca4417c6d1d36a60373a75bfe656",
     "07b8e15e32be4270814359aa379ce7d0d73b637b",
     "675fb6d543451cc0dd0c5bf3463f42476440ec60",
-    "08459c579d58aaf2a34733f9934c9d6643b86464"
+    "08459c579d58aaf2a34733f9934c9d6643b86464",
+    "35e51b6aa59eb22ce5513dde65552a60958240eb",
+    "d44b91fb93548ad16c2686d7e5062fbbd8d32cd8",
+    "23f0e210538369999d627c9d50521990f76c8ed7"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
