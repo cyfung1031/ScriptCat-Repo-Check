@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:53:38.448Z",
+  "generatedAt": "2026-12-30T09:24:59.241Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,30 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "2000b6380e83ac03f706acec7eeaa2e1812a4c20",
+      "shortSha": "2000b63",
+      "title": "🐛 修复 OpenUserJS 精简元数据导致的更新检查失败及静默更新权限校验问题 (#1946)",
+      "author": "Him",
+      "date": "2026-12-30T06:24:50Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/2000b6380e83ac03f706acec7eeaa2e1812a4c20"
+    },
+    {
+      "sha": "86e27eaa2208396dad2519515b546155730744d2",
+      "shortSha": "86e27ea",
+      "title": "🔒 新下载的资源在交给脚本前也校验 SRI (#1938)",
+      "author": "cyfung1031",
+      "date": "2026-12-30T03:33:35Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/86e27eaa2208396dad2519515b546155730744d2"
+    },
+    {
+      "sha": "fc31136e3a751aaebf2b09fba4ef36d01d2aa18f",
+      "shortSha": "fc31136",
+      "title": "📄 明确正式版与 beta 的 PR 目标分支及同步职责 (#1941)",
+      "author": "cyfung1031",
+      "date": "2026-12-30T03:21:07Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/fc31136e3a751aaebf2b09fba4ef36d01d2aa18f"
+    },
     {
       "sha": "5b1ba60d535f45d0ad0beef2fdd8157384fcf663",
       "shortSha": "5b1ba60",
@@ -1265,30 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-08-04T09:37:19Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/65121faaa5376eaa0d04657c2d1855a402bd153d"
-    },
-    {
-      "sha": "76ead75dd5a48a291924a7e3d88bc07d9a4f9d84",
-      "shortSha": "76ead75",
-      "title": "✨ popup 脚本列表展开数量改为可配置，与菜单展开数量分开 (#1645)",
-      "author": "wangyizhi",
-      "date": "2026-08-04T05:52:52Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/76ead75dd5a48a291924a7e3d88bc07d9a4f9d84"
-    },
-    {
-      "sha": "13ddf857f11806314e64425b9b602350d70933dd",
-      "shortSha": "13ddf85",
-      "title": "♻️ 使用官方 MCP SDK 重构客户端 (#1643)",
-      "author": "wangyizhi",
-      "date": "2026-08-03T03:25:58Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/13ddf857f11806314e64425b9b602350d70933dd"
-    },
-    {
-      "sha": "9686b3247ff72a80b2af3e8aafba19474f5260f8",
-      "shortSha": "9686b32",
-      "title": "✨ 图标服务新增「禁用」档,彻底关闭 favicon 获取 (#1637)",
-      "author": "wangyizhi",
-      "date": "2026-07-27T03:46:18Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/9686b3247ff72a80b2af3e8aafba19474f5260f8"
     }
   ],
   "betaCommits": [
@@ -3584,7 +3584,10 @@
     "35e51b6aa59eb22ce5513dde65552a60958240eb",
     "d44b91fb93548ad16c2686d7e5062fbbd8d32cd8",
     "23f0e210538369999d627c9d50521990f76c8ed7",
-    "5b1ba60d535f45d0ad0beef2fdd8157384fcf663"
+    "5b1ba60d535f45d0ad0beef2fdd8157384fcf663",
+    "fc31136e3a751aaebf2b09fba4ef36d01d2aa18f",
+    "86e27eaa2208396dad2519515b546155730744d2",
+    "2000b6380e83ac03f706acec7eeaa2e1812a4c20"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
