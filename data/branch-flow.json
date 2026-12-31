@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:34:57.943Z",
+  "generatedAt": "2026-12-31T15:20:52.487Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,14 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946",
+      "shortSha": "c20e8e2",
+      "title": "🐛 修复带查询参数的脚本链接安装 404，以及与 TM/VM 共存时有时不打开安装页 (#1949)",
+      "author": "wangyizhi",
+      "date": "2026-12-31T08:08:28Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946"
+    },
     {
       "sha": "2000b6380e83ac03f706acec7eeaa2e1812a4c20",
       "shortSha": "2000b63",
@@ -1281,14 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-08-05T02:01:44Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/eeb8cb05c5a969c59a4276a7964933cffcfc7e5f"
-    },
-    {
-      "sha": "65121faaa5376eaa0d04657c2d1855a402bd153d",
-      "shortSha": "65121fa",
-      "title": "🐛 修复脚本设置缺少 context-menu 运行时机 (#1652)",
-      "author": "wangyizhi",
-      "date": "2026-08-04T09:37:19Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/65121faaa5376eaa0d04657c2d1855a402bd153d"
     }
   ],
   "betaCommits": [
@@ -3587,7 +3587,8 @@
     "5b1ba60d535f45d0ad0beef2fdd8157384fcf663",
     "fc31136e3a751aaebf2b09fba4ef36d01d2aa18f",
     "86e27eaa2208396dad2519515b546155730744d2",
-    "2000b6380e83ac03f706acec7eeaa2e1812a4c20"
+    "2000b6380e83ac03f706acec7eeaa2e1812a4c20",
+    "c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
