@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:14:19.111Z",
+  "generatedAt": "2027-01-01T18:54:44.721Z",
   "source": {
     "repo": "scriptscat/scriptcat",
     "mainBranch": "main",
@@ -10,6 +10,38 @@
     "previousContextLimit": 80
   },
   "mainCommits": [
+    {
+      "sha": "e2d13b547aaa1433fa947895a5b2bead260a5fbb",
+      "shortSha": "e2d13b5",
+      "title": "🐛 修复重新安装相同版本脚本时仍显示版本变更的问题 (#1962)",
+      "author": "ahmeddwaellll",
+      "date": "2027-01-01T16:01:40Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/e2d13b547aaa1433fa947895a5b2bead260a5fbb"
+    },
+    {
+      "sha": "3237da6c8165bfbaf5b8b64d32d055eb7735521e",
+      "shortSha": "3237da6",
+      "title": "🐛 修复 Helium 隐身模式关闭全局开关后脚本仍执行 (#1950)",
+      "author": "subhan",
+      "date": "2027-01-01T16:00:12Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/3237da6c8165bfbaf5b8b64d32d055eb7735521e"
+    },
+    {
+      "sha": "f4f93642b6b5f3befb4a97d9c635890e6462705b",
+      "shortSha": "f4f9364",
+      "title": "🐛 修复新版脚本列表和编辑器的滚动边界 (#1954)",
+      "author": "cyfung1031",
+      "date": "2027-01-01T15:42:08Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/f4f93642b6b5f3befb4a97d9c635890e6462705b"
+    },
+    {
+      "sha": "919975661c6ac36514f3322db51aeeca96309b9b",
+      "shortSha": "9199756",
+      "title": "🐛 修复 Firefox 中未触发 onBeforeRequest 的请求卡住所有后续 GM_xmlhttpRequest (#1943)",
+      "author": "cyfung1031",
+      "date": "2027-01-01T12:44:12Z",
+      "url": "https://github.com/scriptscat/scriptcat/commit/919975661c6ac36514f3322db51aeeca96309b9b"
+    },
     {
       "sha": "c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946",
       "shortSha": "c20e8e2",
@@ -1257,38 +1289,6 @@
       "author": "wangyizhi",
       "date": "2026-08-06T03:35:46Z",
       "url": "https://github.com/scriptscat/scriptcat/commit/e2a38150ac731f153a93d9c0fbeb0cde686e45e0"
-    },
-    {
-      "sha": "5aa0f25ed2a73e91050a3dd910db1e35f73657c8",
-      "shortSha": "5aa0f25",
-      "title": "💄 修复安卓端界面适配：动态视口高度 + 窄屏表格/设置行/日志统计条重排 (#1636)",
-      "author": "Renji Yuusei",
-      "date": "2026-08-05T07:36:05Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/5aa0f25ed2a73e91050a3dd910db1e35f73657c8"
-    },
-    {
-      "sha": "92077a4f77531867b0cf0ad851553264d1d6f0c1",
-      "shortSha": "92077a4",
-      "title": "✨ 增加 Popup 站点范围快捷操作 (#1646)",
-      "author": "wangyizhi",
-      "date": "2026-08-05T07:01:56Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/92077a4f77531867b0cf0ad851553264d1d6f0c1"
-    },
-    {
-      "sha": "6c2c43d055ddeef59e034eb3dbee1f35335f6dc5",
-      "shortSha": "6c2c43d",
-      "title": "✨ 安全重构 ScriptCat MCP 桥接：sctl 本地守护进程、分级授权与人工确认 (#1573)",
-      "author": "cyfung1031",
-      "date": "2026-08-05T06:46:45Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/6c2c43d055ddeef59e034eb3dbee1f35335f6dc5"
-    },
-    {
-      "sha": "eeb8cb05c5a969c59a4276a7964933cffcfc7e5f",
-      "shortSha": "eeb8cb0",
-      "title": "✅ 清理高置信冗余测试 (#1653)",
-      "author": "wangyizhi",
-      "date": "2026-08-05T02:01:44Z",
-      "url": "https://github.com/scriptscat/scriptcat/commit/eeb8cb05c5a969c59a4276a7964933cffcfc7e5f"
     }
   ],
   "betaCommits": [
@@ -3588,7 +3588,11 @@
     "fc31136e3a751aaebf2b09fba4ef36d01d2aa18f",
     "86e27eaa2208396dad2519515b546155730744d2",
     "2000b6380e83ac03f706acec7eeaa2e1812a4c20",
-    "c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946"
+    "c20e8e2fe0a8fbbaacfc8ef6ccbaef83b6885946",
+    "919975661c6ac36514f3322db51aeeca96309b9b",
+    "f4f93642b6b5f3befb4a97d9c635890e6462705b",
+    "3237da6c8165bfbaf5b8b64d32d055eb7735521e",
+    "e2d13b547aaa1433fa947895a5b2bead260a5fbb"
   ],
   "betaOnlyShas": [],
   "previousBetaShas": [
